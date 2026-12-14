@@ -1,0 +1,18 @@
+# Resident Evil 0 HD Remaster (010097000BC10000) Profile
+title_id	010097000BC10000
+name	Resident Evil 0 HD Remaster
+region	ALL
+version	1.0.0
+sdk	5.4.0.0
+engine	MT Framework
+graphics	NVN
+module	main	fb4239aa962b429b3d1776af92d93e79	10510248	8424532	565808	9608656
+module	sdk	26ffb122262ca25e4c016c0af2f92a29	5142880	6082664	390528	1010304
+module	subsdk0	41097c438a36afd2e879fa6f5e0f0850	3414216	2503032	226824	1161720
+memory_base	0x40000000
+heap_size	0x20000000
+nvn_api	1
+nvn_driver	1.3
+shader_language	NVN
+shader_model	1.3
+build_type	Release
