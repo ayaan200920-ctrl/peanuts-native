@@ -16,8 +16,9 @@ module	main	fb4239aa962b429b3d1776af92d93e79	10510248	8424532	565808	9608656
 module	sdk	26ffb122262ca25e4c016c0af2f92a29	5142880	6082664	390528	1010304
 module	subsdk0	41097c438a36afd2e879fa6f5e0f0850	3414216	2503032	226824	1161720
 
-# Modules key (required by validation)
+# Required keys for validation
 modules	main	sdk	subsdk0
+program_id	010097000BC10000
 
 # Memory layout
 memory_base	0x40000000
